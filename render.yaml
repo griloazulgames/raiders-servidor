@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: raiders-servidor
+    runtime: python
+    plan: free
+    region: virginia
+    buildCommand: python --version
+    startCommand: python servidor.py
+    healthCheckPath: /
